@@ -1,0 +1,1122 @@
+{
+	"boxes" : [ 		{
+			"box" : 			{
+				"maxclass" : "attrui",
+				"id" : "obj-54",
+				"parameter_enable" : 0,
+				"numoutlets" : 1,
+				"outlettype" : [ "" ],
+				"patching_rect" : [ 529.0, 257.0, 150.0, 22.0 ],
+				"attr" : "dt",
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "attrui",
+				"id" : "obj-52",
+				"parameter_enable" : 0,
+				"numoutlets" : 1,
+				"outlettype" : [ "" ],
+				"patching_rect" : [ 529.0, 221.0, 150.0, 22.0 ],
+				"attr" : "b",
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "button",
+				"id" : "obj-50",
+				"parameter_enable" : 0,
+				"numoutlets" : 1,
+				"outlettype" : [ "bang" ],
+				"patching_rect" : [ 442.0, 358.0, 24.0, 24.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "dx/dt= change in position over time ",
+				"linecount" : 2,
+				"id" : "obj-48",
+				"numoutlets" : 0,
+				"patching_rect" : [ 930.0, 543.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.matrix partPos",
+				"id" : "obj-46",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_matrix", "" ],
+				"patching_rect" : [ 114.0, 495.0, 98.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "this is how the operations are performed on the particles in order for them to create the shapes ",
+				"linecount" : 2,
+				"id" : "obj-45",
+				"numoutlets" : 0,
+				"patching_rect" : [ 163.0, 409.0, 313.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "particle positions",
+				"id" : "obj-43",
+				"numoutlets" : 0,
+				"patching_rect" : [ 211.0, 369.0, 150.0, 20.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.matrix partPos",
+				"id" : "obj-41",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_matrix", "" ],
+				"patching_rect" : [ 114.0, 368.0, 98.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.gen",
+				"id" : "obj-40",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_matrix", "" ],
+				"patching_rect" : [ 114.0, 410.0, 41.0, 22.0 ],
+				"numinlets" : 1,
+				"patcher" : 				{
+					"fileversion" : 1,
+					"appversion" : 					{
+						"major" : 8,
+						"minor" : 6,
+						"revision" : 5,
+						"architecture" : "x64",
+						"modernui" : 1
+					}
+,
+					"classnamespace" : "jit.gen",
+					"rect" : [ 59.0, 106.0, 1084.0, 591.0 ],
+					"bglocked" : 0,
+					"openinpresentation" : 0,
+					"default_fontsize" : 12.0,
+					"default_fontface" : 0,
+					"default_fontname" : "Arial",
+					"gridonopen" : 1,
+					"gridsize" : [ 15.0, 15.0 ],
+					"gridsnaponopen" : 1,
+					"objectsnaponopen" : 1,
+					"statusbarvisible" : 2,
+					"toolbarvisible" : 1,
+					"lefttoolbarpinned" : 0,
+					"toptoolbarpinned" : 0,
+					"righttoolbarpinned" : 0,
+					"bottomtoolbarpinned" : 0,
+					"toolbars_unpinned_last_save" : 0,
+					"tallnewobj" : 0,
+					"boxanimatetime" : 200,
+					"enablehscroll" : 1,
+					"enablevscroll" : 1,
+					"devicewidth" : 0.0,
+					"description" : "",
+					"digest" : "",
+					"tags" : "",
+					"style" : "",
+					"subpatcher_template" : "",
+					"assistshowspatchername" : 0,
+					"boxes" : [ 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* dt",
+								"id" : "obj-40",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 459.0, 289.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* dt",
+								"id" : "obj-39",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 315.0, 281.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* dt",
+								"id" : "obj-36",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 167.0, 281.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "sets the speed or how fast particles are chaning position",
+								"id" : "obj-35",
+								"numoutlets" : 0,
+								"patching_rect" : [ 716.0, 109.0, 307.0, 20.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "param dt 0.001",
+								"id" : "obj-32",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 617.0, 108.0, 89.0, 22.0 ],
+								"numinlets" : 0
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-31",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 459.0, 327.0, 68.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-30",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 459.0, 228.0, 68.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "the operation performed on the current particle positon that outputs next position. this is reccursive so the next position will be reinputed into the formula as the initial position. essentially, it takes the x, y, z coordinates and uses it to effect the position of the particle or the value of \"delta\" which just means change in postion. ",
+								"linecount" : 13,
+								"id" : "obj-29",
+								"numoutlets" : 0,
+								"patching_rect" : [ 611.0, 228.0, 150.0, 181.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "sin",
+								"id" : "obj-27",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 508.0, 176.0, 24.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* -b",
+								"id" : "obj-26",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 459.0, 176.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-25",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 292.0, 327.0, 42.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-24",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 315.0, 228.0, 112.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "sin",
+								"id" : "obj-23",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 408.0, 176.0, 24.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* -b",
+								"id" : "obj-22",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 315.0, 176.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-21",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 148.0, 316.0, 38.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "+",
+								"id" : "obj-20",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 167.0, 228.0, 117.0, 22.0 ],
+								"numinlets" : 2
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "sin",
+								"id" : "obj-19",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 265.0, 176.0, 24.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "* -b",
+								"id" : "obj-18",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 167.0, 176.0, 27.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "sets the constant b",
+								"id" : "obj-17",
+								"numoutlets" : 0,
+								"patching_rect" : [ 705.0, 75.0, 150.0, 20.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "param b 0.19",
+								"id" : "obj-15",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 617.0, 74.0, 79.0, 22.0 ],
+								"numinlets" : 0
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "outputs the final vector as one (re-packs)",
+								"id" : "obj-14",
+								"numoutlets" : 0,
+								"patching_rect" : [ 231.0, 412.0, 266.0, 20.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "vec 0 0 0",
+								"id" : "obj-12",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 148.0, 411.0, 57.0, 22.0 ],
+								"numinlets" : 3
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "takes apart or unpacks particle position",
+								"id" : "obj-11",
+								"numoutlets" : 0,
+								"patching_rect" : [ 535.0, 136.0, 253.0, 20.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "swiz z",
+								"id" : "obj-9",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 408.0, 135.0, 41.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "swiz y",
+								"id" : "obj-8",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 265.0, 135.0, 41.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "swiz x",
+								"id" : "obj-7",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 167.0, 135.0, 41.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "gives the initial position of each particle x, y, z",
+								"id" : "obj-6",
+								"numoutlets" : 0,
+								"patching_rect" : [ 225.0, 60.0, 292.0, 20.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "comment",
+								"text" : "dx/dt= -bx + siny\n\n\ndy/dt= -by + sinz\n\n\ndz/= -bz + sinz",
+								"linecount" : 7,
+								"id" : "obj-33",
+								"numoutlets" : 0,
+								"patching_rect" : [ 17.0, 195.0, 133.0, 100.0 ],
+								"numinlets" : 1
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "in 1",
+								"id" : "obj-1",
+								"numoutlets" : 1,
+								"outlettype" : [ "" ],
+								"patching_rect" : [ 179.5, 59.0, 28.0, 22.0 ],
+								"numinlets" : 0
+							}
+
+						}
+, 						{
+							"box" : 							{
+								"maxclass" : "newobj",
+								"text" : "out 1",
+								"id" : "obj-4",
+								"numoutlets" : 0,
+								"patching_rect" : [ 148.0, 460.0, 35.0, 22.0 ],
+								"numinlets" : 1
+							}
+
+						}
+ ],
+					"lines" : [ 						{
+							"patchline" : 							{
+								"source" : [ "obj-40", 0 ],
+								"destination" : [ "obj-31", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-30", 0 ],
+								"destination" : [ "obj-40", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-9", 0 ],
+								"destination" : [ "obj-31", 1 ],
+								"midpoints" : [ 417.5, 168.0, 444.0, 168.0, 444.0, 267.0, 517.5, 267.0 ],
+								"order" : 0
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-20", 0 ],
+								"destination" : [ "obj-36", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-36", 0 ],
+								"destination" : [ "obj-21", 1 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-39", 0 ],
+								"destination" : [ "obj-25", 1 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-24", 0 ],
+								"destination" : [ "obj-39", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-21", 0 ],
+								"destination" : [ "obj-12", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-25", 0 ],
+								"destination" : [ "obj-12", 1 ],
+								"midpoints" : [ 301.5, 396.0, 176.5, 396.0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-31", 0 ],
+								"destination" : [ "obj-12", 2 ],
+								"midpoints" : [ 468.5, 396.0, 195.5, 396.0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-27", 0 ],
+								"destination" : [ "obj-30", 1 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-26", 0 ],
+								"destination" : [ "obj-30", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-7", 0 ],
+								"destination" : [ "obj-27", 0 ],
+								"midpoints" : [ 176.5, 159.0, 252.0, 159.0, 252.0, 120.0, 517.5, 120.0 ],
+								"order" : 0
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-9", 0 ],
+								"destination" : [ "obj-26", 0 ],
+								"midpoints" : [ 417.5, 159.0, 468.5, 159.0 ],
+								"order" : 1
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-8", 0 ],
+								"destination" : [ "obj-25", 0 ],
+								"midpoints" : [ 274.5, 168.0, 301.5, 168.0 ],
+								"order" : 1
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-23", 0 ],
+								"destination" : [ "obj-24", 1 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-22", 0 ],
+								"destination" : [ "obj-24", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-9", 0 ],
+								"destination" : [ "obj-23", 0 ],
+								"order" : 2
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-8", 0 ],
+								"destination" : [ "obj-22", 0 ],
+								"midpoints" : [ 274.5, 159.0, 324.5, 159.0 ],
+								"order" : 0
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-7", 0 ],
+								"destination" : [ "obj-21", 0 ],
+								"midpoints" : [ 176.5, 159.0, 162.0, 159.0, 162.0, 267.0, 157.5, 267.0 ],
+								"order" : 2
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-19", 0 ],
+								"destination" : [ "obj-20", 1 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-18", 0 ],
+								"destination" : [ "obj-20", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-8", 0 ],
+								"destination" : [ "obj-19", 0 ],
+								"order" : 2
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-7", 0 ],
+								"destination" : [ "obj-18", 0 ],
+								"order" : 1
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-12", 0 ],
+								"destination" : [ "obj-4", 0 ]
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-1", 0 ],
+								"destination" : [ "obj-9", 0 ],
+								"midpoints" : [ 189.0, 120.0, 417.5, 120.0 ],
+								"order" : 0
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-1", 0 ],
+								"destination" : [ "obj-8", 0 ],
+								"midpoints" : [ 189.0, 120.0, 274.5, 120.0 ],
+								"order" : 1
+							}
+
+						}
+, 						{
+							"patchline" : 							{
+								"source" : [ "obj-1", 0 ],
+								"destination" : [ "obj-7", 0 ],
+								"midpoints" : [ 189.0, 120.0, 176.5, 120.0 ],
+								"order" : 2
+							}
+
+						}
+ ]
+				}
+
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "sin = operation performed on values x, y, z",
+				"linecount" : 2,
+				"id" : "obj-39",
+				"numoutlets" : 0,
+				"patching_rect" : [ 930.0, 502.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "x, y, z = current states of particles ",
+				"linecount" : 2,
+				"id" : "obj-37",
+				"numoutlets" : 0,
+				"patching_rect" : [ 930.0, 461.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "b= constant",
+				"id" : "obj-35",
+				"numoutlets" : 0,
+				"patching_rect" : [ 930.0, 429.0, 150.0, 20.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "dx/dt= -bx + siny\n\n\ndy/dt= -by + sinz\n\n\ndz/= -bz + sinz",
+				"linecount" : 7,
+				"id" : "obj-33",
+				"numoutlets" : 0,
+				"patching_rect" : [ 737.0, 429.0, 133.0, 100.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "mathmatical formulas used to generate the path that the particles take on each axis ",
+				"linecount" : 2,
+				"id" : "obj-31",
+				"numoutlets" : 0,
+				"patching_rect" : [ 737.0, 375.0, 289.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "creates view window ",
+				"id" : "obj-29",
+				"numoutlets" : 0,
+				"patching_rect" : [ 340.0, 139.0, 150.0, 20.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "generates random values for the particles and sets amount of partices ",
+				"linecount" : 2,
+				"id" : "obj-27",
+				"numoutlets" : 0,
+				"patching_rect" : [ 250.0, 282.0, 251.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "this insures that the values of the coordinates of the points are within these values",
+				"linecount" : 2,
+				"id" : "obj-25",
+				"numoutlets" : 0,
+				"patching_rect" : [ 263.0, 323.0, 328.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "this is the point setting and attributes ",
+				"linecount" : 2,
+				"id" : "obj-23",
+				"numoutlets" : 0,
+				"patching_rect" : [ 529.0, 588.5, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "resets the viewpoint to initial state ",
+				"linecount" : 2,
+				"id" : "obj-21",
+				"numoutlets" : 0,
+				"patching_rect" : [ 935.0, 22.5, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "this is allowing us to control the window ",
+				"linecount" : 2,
+				"id" : "obj-19",
+				"numoutlets" : 0,
+				"patching_rect" : [ 856.0, 63.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "This is setting the camera and the point of view ",
+				"linecount" : 2,
+				"id" : "obj-17",
+				"numoutlets" : 0,
+				"patching_rect" : [ 837.0, 122.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "message",
+				"text" : "anim_reset",
+				"id" : "obj-15",
+				"numoutlets" : 1,
+				"outlettype" : [ "" ],
+				"patching_rect" : [ 862.0, 28.0, 68.0, 22.0 ],
+				"numinlets" : 2
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.anim.drive @ui_listen 1",
+				"id" : "obj-13",
+				"numoutlets" : 2,
+				"outlettype" : [ "", "" ],
+				"patching_rect" : [ 709.0, 52.0, 145.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.gl.camera attractive @lookat 0. 0. 0. @locklook 1",
+				"linecount" : 3,
+				"id" : "obj-12",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_gl_texture", "" ],
+				"patching_rect" : [ 709.0, 106.0, 115.0, 49.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.map @map 0. 1. -1. 1.",
+				"id" : "obj-11",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_matrix", "" ],
+				"patching_rect" : [ 114.0, 323.0, 140.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "button",
+				"id" : "obj-10",
+				"parameter_enable" : 0,
+				"numoutlets" : 1,
+				"outlettype" : [ "bang" ],
+				"patching_rect" : [ 114.0, 213.5, 24.0, 24.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.noise 3 float32 2500",
+				"id" : "obj-8",
+				"numoutlets" : 2,
+				"outlettype" : [ "jit_matrix", "" ],
+				"patching_rect" : [ 114.0, 282.0, 129.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.gl.mesh attractive @draw_mode points @color 1. 1. 1. 1. @point_size 3.",
+				"id" : "obj-7",
+				"numoutlets" : 2,
+				"outlettype" : [ "", "" ],
+				"patching_rect" : [ 114.0, 594.0, 406.0, 22.0 ],
+				"numinlets" : 9
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "jit.fpsgui",
+				"id" : "obj-6",
+				"numoutlets" : 2,
+				"fontsize" : 12.0,
+				"outlettype" : [ "", "" ],
+				"fontname" : "Arial",
+				"patching_rect" : [ 216.5, 208.0, 80.0, 35.0 ],
+				"fontface" : 0,
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "toggle",
+				"id" : "obj-3",
+				"parameter_enable" : 0,
+				"numoutlets" : 1,
+				"outlettype" : [ "int" ],
+				"patching_rect" : [ 119.0, 86.0, 24.0, 24.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "jit.world attractive @floating 1 @fsaa 1",
+				"id" : "obj-1",
+				"numoutlets" : 3,
+				"outlettype" : [ "jit_matrix", "bang", "" ],
+				"patching_rect" : [ 119.0, 138.0, 214.0, 22.0 ],
+				"numinlets" : 1
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "comment",
+				"text" : "changing the values of b and dt ",
+				"linecount" : 2,
+				"id" : "obj-56",
+				"numoutlets" : 0,
+				"patching_rect" : [ 681.0, 229.0, 150.0, 33.0 ],
+				"numinlets" : 1
+			}
+
+		}
+ ],
+	"lines" : [ 		{
+			"patchline" : 			{
+				"source" : [ "obj-52", 0 ],
+				"destination" : [ "obj-40", 0 ],
+				"midpoints" : [ 538.5, 246.0, 306.0, 246.0, 306.0, 267.0, 99.0, 267.0, 99.0, 405.0, 123.5, 405.0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-54", 0 ],
+				"destination" : [ "obj-40", 0 ],
+				"midpoints" : [ 538.5, 282.0, 513.0, 282.0, 513.0, 267.0, 99.0, 267.0, 99.0, 405.0, 123.5, 405.0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-1", 1 ],
+				"destination" : [ "obj-41", 0 ],
+				"midpoints" : [ 226.0, 195.0, 99.0, 195.0, 99.0, 363.0, 123.5, 363.0 ],
+				"order" : 1
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-46", 0 ],
+				"destination" : [ "obj-7", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-40", 0 ],
+				"destination" : [ "obj-46", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-41", 0 ],
+				"destination" : [ "obj-40", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-11", 0 ],
+				"destination" : [ "obj-41", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-15", 0 ],
+				"destination" : [ "obj-12", 0 ],
+				"midpoints" : [ 871.5, 51.0, 855.0, 51.0, 855.0, 39.0, 696.0, 39.0, 696.0, 93.0, 718.5, 93.0 ],
+				"order" : 0
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-15", 0 ],
+				"destination" : [ "obj-13", 0 ],
+				"midpoints" : [ 871.5, 51.0, 855.0, 51.0, 855.0, 39.0, 718.5, 39.0 ],
+				"order" : 1
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-13", 0 ],
+				"destination" : [ "obj-12", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-8", 0 ],
+				"destination" : [ "obj-11", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-10", 0 ],
+				"destination" : [ "obj-8", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-1", 1 ],
+				"destination" : [ "obj-6", 0 ],
+				"order" : 0
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-3", 0 ],
+				"destination" : [ "obj-1", 0 ]
+			}
+
+		}
+ ],
+	"appversion" : 	{
+		"major" : 8,
+		"minor" : 6,
+		"revision" : 5,
+		"architecture" : "x64",
+		"modernui" : 1
+	}
+,
+	"classnamespace" : "box"
+}
